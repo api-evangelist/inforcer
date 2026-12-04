@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Inforcer is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/inforcer
+Inforcer is a multi‑tenant platform built for Managed Service Providers to sell, secure and support Microsoft 365 and Copilot at scale. Founded in the UK in 2023, the company now serves over 1,400 MSPs across 38 countries from offices in the UK, US, Europe and Australia. The platform combines Microsoft 365 management, policy automation, threat detection and AI‑enabled response, helping MSPs streamline onboarding, reduce engineering effort and improve security for their customers.
+
+**Areas:** Company · MSP · Microsoft365 · Security · AI
+
+## Inforcer on APIs.io
+
+Everything profiled for Inforcer is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/inforcer/](https://apis.io/providers/inforcer/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Inforcer Assessments API](https://apis.io/apis/inforcer/inforcer-assessments-api/) — Endpoints for managing assessments
+- [Inforcer Audit API](https://apis.io/apis/inforcer/inforcer-audit-api/) — Endpoints for viewing activity log events in the system
+- [Inforcer Reports API](https://apis.io/apis/inforcer/inforcer-reports-api/) — Endpoints for triggering and managing reports
+- [Inforcer Tenants API](https://apis.io/apis/inforcer/inforcer-tenants-api/) — Endpoints for managing tenants in the system
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Inforcer Agentic Access](https://apis.io/agentic-access/inforcer/inforcer-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [getUserResponse](https://apis.io/schemas/inforcer/inforcer-get-user-response/)
+- [getUserSummariesResponse](https://apis.io/schemas/inforcer/inforcer-get-user-summaries-response/)
+- [searchAuditEventsRequest](https://apis.io/schemas/inforcer/inforcer-search-audit-events-request/)
+- [tenantComparisonResponse](https://apis.io/schemas/inforcer/inforcer-tenant-comparison-response/)
+- [tenantGroupsResponse](https://apis.io/schemas/inforcer/inforcer-tenant-groups-response/)
+- [triggerReportRequest](https://apis.io/schemas/inforcer/inforcer-trigger-report-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Inforcer Context](https://apis.io/jsonld/inforcer/inforcer-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Inforcer API Rules](https://apis.io/rules/inforcer/inforcer-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Inforcer Authentication](https://apis.io/security/inforcer/inforcer-authentication/)
+- [Inforcer Domain Security](https://apis.io/security/inforcer/inforcer-domain-security/)
+- [Inforcer Trust Center](https://apis.io/security/inforcer/inforcer-trust-center/)
+- [Inforcer Vulnerability Disclosure](https://apis.io/security/inforcer/inforcer-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.inforcer.com)
+- [Documentation](https://docs.inforcer.com/)
+- [Security](https://trust.inforcer.com/)
+- [Compliance](https://trust.inforcer.com/)
+- [Privacy policy](https://www.inforcer.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 46.7** — developing · rubric 0.30.0 · scored 2026-12-04
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 66.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 21.3 |
+
+**Agent readiness 39.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 29.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/inforcer/](https://apis.io/providers/inforcer/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Inforcer: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/inforcer/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
